@@ -93,7 +93,7 @@ err = xml.NewDecoder(resp.Body).Decode(&result)
 ## Plugins
 
 The network plugin protocol and its examples are in the plugin SDK,
-`github.com/attimis/plugin-sdk` (package `go/obplugin`).
+`github.com/attimis/obplugin` (package `go/obplugin`).
 
 ## License
 
